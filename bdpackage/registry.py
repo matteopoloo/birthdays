@@ -1,8 +1,8 @@
 class Person: 
     """ This class represents a person ."""
     def __init__ (self , name , birthday):
-        self.name = name
-        self.profession = profession
+        self.__name = name
+        self.__birthday = name
 
     def work ( self ):
         print (f"{ self.name } works as a { self.profession }")
