@@ -1,6 +1,6 @@
 class Person: 
     """ This class represents a person ."""
-    def __init__ (self , name , profession ):
+    def __init__ (self , name , birthday):
         self.name = name
         self.profession = profession
 
