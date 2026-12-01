@@ -4,8 +4,8 @@ class Person:
         self.__name = name
         self.__birthday = birthday
 
-    def work ( self ):
-        print (f"{ self.name } works as a { self.profession }")
+    def get_name(self):
+        return self.__name
 
-harry = Person (" Harry ", " Software Engineer ")
-harry.work ()
+    def get_birthday(self):
+        return self.__birthday
