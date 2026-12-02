@@ -16,3 +16,6 @@ class Person:
     def set_birthday(self, birthday):
         self.__birthday = birthday
 
+    def __str__(self):
+        return self.get_name() + "'s birthday is " + str(self.get_birthday())
+
