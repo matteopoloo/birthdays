@@ -21,5 +21,5 @@ class Person:
 
 
 class VIPContact(Person):
-    def VIPContact(self):
+    def vip_contact(self):
         print("inside VIPContact class")
