@@ -21,8 +21,8 @@ class Person:
 
 
 class VIPContact(Person):
-    def __init__(self, name, notes):
-        super().__init__ (name)
+    def __init__(self, name, birthday, notes):
+        super().__init__ (name, birthday)
         self.notes= notes
 
     def get_notes(self):
