@@ -28,7 +28,7 @@ class VIPContact(Person):
     def get_notes(self):
         return self.__notes
 
-    def set_notes(self, note):
+    def set_notes(self, notes):
         self.__name = notes
     
     def __str__(self):
