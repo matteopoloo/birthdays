@@ -19,3 +19,7 @@ class Person:
     def __str__(self):
         return self.get_name() + "'s birthday is " + str(self.get_birthday())
 
+
+class VIPContact(Person):
+    def VIPContact(self):
+        print("inside VIPContact class")
