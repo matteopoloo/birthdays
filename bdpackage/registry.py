@@ -21,6 +21,15 @@ class Person:
 
 
 class VIPContact(Person):
-    def __init__(self,name,notes):
+    def __init__(self, name, notes):
         super().__init__ (name)
         self.notes= notes
+
+    def get_notes(self):
+        return self.__notes
+
+    def set_notes(self, note):
+        self.__name = notes
+    
+    def __str__(self):
+        return self.get_name() + "'s birthday is " + str(self.get_birthday()) + ". | Notes: " + self.get_notes()
