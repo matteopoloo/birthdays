@@ -29,6 +29,22 @@ class TestRegistryModule(unittest.TestCase):
             "Donald Trump's birthday is 06/14/1946. | Notes: US President",
         )
 
+    def test_static_validation_methods(self):
+        # validate_name: more than 3 characters and containing a space
+        self.assertTrue(BirthdayRegistry.validate_name("Albert Einstein"))
+        self.assertTrue(BirthdayRegistry.validate_name("Ada Lovelace"))
+        self.assertFalse(BirthdayRegistry.validate_name("Albert"))
+        self.assertFalse(BirthdayRegistry.validate_name("Al"))
+        self.assertFalse(BirthdayRegistry.validate_name(""))
+
+        # validate_date: MM/DD/YYYY
+        self.assertTrue(BirthdayRegistry.validate_date("12/10/1815"))
+        self.assertTrue(BirthdayRegistry.validate_date("02/29/2000"))
+        self.assertFalse(BirthdayRegistry.validate_date("invalid-date"))
+        self.assertFalse(BirthdayRegistry.validate_date("13/10/1815"))
+        self.assertFalse(BirthdayRegistry.validate_date("02/30/2000"))
+        self.assertFalse(BirthdayRegistry.validate_date(""))
+
     def tearDown(self):
         if os.path.exists(self.temp_filename):
             os.remove(self.temp_filename)
