@@ -13,3 +13,7 @@ class TestRegistryModule(unittest.TestCase):
             f.write("Donald Trump,06/14/1946,US President\n")       # Valid VIPContact
             f.write("Albert,03/14/1879,\n")                         # Invalid name
             f.write("Tim Berners-Lee,invalid-date,Inventor\n")      # Invalid date
+
+    def tearDown(self):
+        if os.path.exists(self.temp_filename):
+            os.remove(self.temp_filename)
